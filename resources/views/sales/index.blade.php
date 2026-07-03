@@ -5,10 +5,10 @@
     <title>Mini-Market - Sales & Accounting</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
-<body class="bg-light">
+<body style="background-color: #ddd8e2;">
     <div class="container mt-5">
         <div class="d-flex justify-content-between align-items-center mb-4">
-            <h2>📊 အရောင်းမှတ်တမ်းနှင့် စာရင်းကိုင်စနစ်</h2>
+            <h2>📊 အရောင်းမှတ်တမ်း</h2>
             <div>
                 <a href="{{ route('products.index') }}" class="btn btn-outline-primary">📦 ပစ္စည်းစာရင်း ပြန်ကြည့်ရန်</a>
                 <a href="{{ route('sales.create') }}" class="btn btn-success">🛒 ကောင်တာဖွင့် / ပစ္စည်းရောင်းရန်</a>
