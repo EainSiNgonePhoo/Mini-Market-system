@@ -1,26 +1,19 @@
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Mini-Market - Sales & Accounting</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-</head>
-<body style="background-color: #ddd8e2;"> -->
+
      @extends('layouts.admin') @section('saleindex')
-    <div class="container mt-5">
-        <div class="d-flex justify-content-between align-items-center mb-4">
-            <h2>📊 အရောင်းမှတ်တမ်း</h2>
-            <div>
-                <a href="{{ route('products.index') }}" class="btn btn-outline-primary">📦 ပစ္စည်းစာရင်း ပြန်ကြည့်ရန်</a>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            
+            
+                <a href="{{ route('products.index') }}" class="btn btn-success">📦 ပစ္စည်းစာရင်း ပြန်ကြည့်ရန်</a>
                 <a href="{{ route('sales.create') }}" class="btn btn-success">🛒 ကောင်တာဖွင့် / ပစ္စည်းရောင်းရန်</a>
-            </div>
+           
         </div>
 
         @if(session('success'))
             <div class="alert alert-success">{{ session('success') }}</div>
         @endif
 
-        <div class="card bg-success text-white mb-4 shadow-sm">
+        <div class="card bg-dark text-white mb-4 shadow-sm">
             <div class="card-body">
                 <h5 class="card-title">💰 စုစုပေါင်း အရောင်းရငွေ (Total Revenue)</h5>
                 <h2>{{ number_format($total_accounting) }} MMK</h2>
@@ -67,7 +60,7 @@
                             <td><strong>{{ number_format($order->total_amount) }} MMK</strong></td>
                             
                             <td>
-                                <a href="{{ route('sales.show', $order->id) }}" target="_blank" class="btn btn-sm btn-outline-dark">📄 ဘောင်ချာထုတ်ရန်</a>
+                                <a href="{{ route('sales.show', $order->id) }}" target="_blank" class="btn btn-sm btn-success">📄 ဘောင်ချာထုတ်ရန်</a>
                             </td>
                         </tr>
                         @empty
@@ -81,6 +74,4 @@
         </div>
     </div>
     @endsection
-    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-</body>
-</html> -->
+    
