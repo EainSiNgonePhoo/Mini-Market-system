@@ -65,9 +65,10 @@
         </p>
         
         <!-- Dashboard (Products Index) သို့ သွားမည့် ခလုတ် -->
-        <a href="{{ route('products.index') }}" class="btn btn-primary btn-enter fw-semibold shadow-sm">
-            စနစ်အတွင်းသို့ ဝင်ရန် 🚀
-        </a>
+        <!-- welcome.blade.php ထဲတွင် ပြင်ရန် -->
+<a href="{{ route('login') }}" class="btn btn-primary btn-enter fw-semibold shadow-sm">
+    စနစ်အတွင်းသို့ ဝင်ရန် 🚀
+</a>
     </div>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>

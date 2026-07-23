@@ -6,7 +6,10 @@
     <title>Add Products</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
-<body class="bg-dark">
+<style>
+    body { background-color: #91b7dc;  }
+</style>
+<body>
     <div class="container mt-5" style="max-width: 600px;">
         <div class="card shaw">
             <div class="card-body">
