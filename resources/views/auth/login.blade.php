@@ -27,9 +27,9 @@
 
 <div class="login-card">
     <h3 class="text-center mb-4 text-primary">🛒 MM-Market</h3>
-    <h6 class="text-center text-muted mb-4">စနစ်အတွင်းသို့ ဝင်ရောက်ပါ</h6>
+    
 
-    <!-- Error ပြသရန် -->
+    
     @if(session('error'))
         <div class="alert alert-danger py-2 fs-7">{{ session('error') }}</div>
     @endif
@@ -37,16 +37,16 @@
     <form action="{{ route('login.post') }}" method="POST">
         @csrf
         <div class="mb-3">
-            <label class="form-label">အီးမေးလ် (Email)</label>
+            <label class="form-label"> Email</label>
             <input type="email" name="email" class="form-control" placeholder="admin@gmail.com" required>
         </div>
 
         <div class="mb-4">
-            <label class="form-label">စကားဝှက် (Password)</label>
+            <label class="form-label">Password</label>
             <input type="password" name="password" class="form-control" placeholder="••••••••" required>
         </div>
 
-        <button type="submit" class="btn btn-primary w-100 py-2">Login ဝင်မည်</button>
+        <button type="submit" class="btn btn-primary w-100 py-2">Login </button>
     </form>
 </div>
 

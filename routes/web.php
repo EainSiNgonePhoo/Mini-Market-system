@@ -29,6 +29,7 @@ Route::middleware(['auth'])->group(function () {
     Route::middleware([AdminMiddleware::class])->group(function () {
         Route::resource('products', ProductController::class);
         Route::get('/sales', [SaleController::class, 'index'])->name('sales.index'); // နေ့ချုပ်ကြည့်ရန်
+        Route::get('/sales/{id}', [SaleController::class, 'show'])->name('sales.show');
     });
 
     // 🛒 Admin ရော Cashier ရော နှစ်ယောက်လုံး သုံးခွင့်ရှိသော POS ကောင်တာ
