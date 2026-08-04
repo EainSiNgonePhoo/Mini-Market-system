@@ -44,7 +44,7 @@ class SaleController extends Controller
             // စတော့စစ်ဆေးခြင်း
             if ($product->stock < $itemData['quantity']) {
                 $order->delete(); // စတော့မလောက်ရင် အော်ဒါကို ဖျက်ပြီး ပြန်ထုတ်ပါတယ်
-                return redirect()->back()->with('error', $product->name . ' သည် လက်ကျန်စတော့ မလုံလောက်ပါ။ စတော့: ' . $product->stock);
+                return redirect()->back()->with('error', $product->name . ' Sorry, this item is out of stock. stock: ' . $product->stock);
             }
 
             $subtotal = $product->selling_price * $itemData['quantity'];
@@ -66,7 +66,7 @@ class SaleController extends Controller
         // ၃။ ပင်မအော်ဒါမှာ စုစုပေါင်း ကျသင့်ငွေကို ပြန်လည် Update လုပ်ပေးပါတယ်
         $order->update(['total_amount' => $total_amount]);
 
-        return redirect()->route('sales.index')->with('success', 'ဘောင်ချာအသစ် ဖွင့်လှစ်ပြီးပါပြီ။');
+        return redirect()->route('sales.index')->with('success', 'success order');
     }
 
     // ပစ္စည်းမျိုးစုံပါဝင်သော ဘောင်ချာပုံစံပြရန်

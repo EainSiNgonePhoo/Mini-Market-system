@@ -33,6 +33,32 @@ class ProductController extends Controller
 
         Product::create($request->all());
 
-        return redirect()->route('products.index')->with('success', 'ကုန်ပစ္စည်းအသစ် ထည့်သွင်းပြီးပါပြီ။');
+        return redirect()->route('products.index')->with('success', 'New items have been added.');
     }
+    // Edit Form ပြရန်
+public function edit($id)
+{
+    $product = Product::findOrFail($id);
+    return view('products.edit', compact('product'));
+}
+
+// Stock ပြင်ဆင်မှု/စတော့ဖြည့်မှုကို သိမ်းရန်
+public function update(Request $request, $id)
+{
+    $product = Product::findOrFail($id);
+
+    $request->validate([
+        'buying_price'  => 'required|numeric',
+        'selling_price' => 'required|numeric',
+        'add_stock'     => 'required|integer|min:0', // ထပ်ဖြည့်မယ့် အရေအတွက်
+    ]);
+
+    // လက်ရှိစတော့ထဲ ထပ်ဖြည့်မယ့် စတော့ကို ပေါင်းထည့်ပေးပါသည်
+    $product->stock += $request->add_stock;
+    $product->buying_price = $request->buying_price;
+    $product->selling_price = $request->selling_price;
+    $product->save();
+
+    return redirect()->route('products.index')->with('success', 'New stock has arrived။');
+}
 }

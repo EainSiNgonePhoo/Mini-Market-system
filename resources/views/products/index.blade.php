@@ -21,6 +21,8 @@
                     <th>Selling Price</th>
                     <th>In Stock</th>
                     <th>Status</th>
+                    <th>Action</th>
+                      
                 </tr>
             </thead>
             <tbody>
@@ -40,10 +42,15 @@
                             <span class="badge bg-danger">Out of Stock</span>
                         @endif
                     </td>
+                    <td>
+                        <a href="{{ route('products.edit', $product->id) }}" class="btn btn-sm btn-warning fw-bold">
+                            ✏️ Restock / Edit
+                        </a>
+                    </td>
                 </tr>
                 @empty
                 <tr>
-                    <td colspan="6" class="text-center py-4">No products found. Please add a new product.</td>
+                    <td colspan="7" class="text-center py-4">No products found. Please add a new product.</td>
                 </tr>
                 @endforelse
             </tbody>

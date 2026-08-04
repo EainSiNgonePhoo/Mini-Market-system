@@ -46,6 +46,19 @@
         </div>
     </div>
 
+    <!-- SweetAlert2 CDN -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+@if ($errors->has('product_code'))
+<script>
+    Swal.fire({
+        icon: 'error',
+        title: 'Product Code Duplicate!',
+        text: 'ဒီ Product Code က ရှိပြီးသား ဖြစ်နေပါသည်။ ကျေးဇူးပြု၍ တခြား Code ဖြည့်ပေးပါ။',
+        confirmButtonColor: '#d33'
+    });
+</script>
+@endif
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
